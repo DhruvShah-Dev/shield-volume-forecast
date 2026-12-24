@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" role="img" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#101418">
+<title>Shield tests per quarter, with a Q4 2026 forecast of 100K, range 89K to 112K</title>
+<rect width="860" height="380" fill="#fff"/>
+<text x="16" y="26" font-size="17" font-weight="700">Shield tests per quarter (thousands)</text>
+<rect x="16" y="38" width="11" height="11" rx="2" fill="#5b6975"/><text x="33" y="48">Reported</text>
+<rect x="112" y="38" width="11" height="11" rx="2" fill="#ffd84a"/><text x="129" y="48">Base forecast, line shows low to high</text>
+<rect x="372" y="38" width="11" height="11" rx="2" fill="#257de0"/><text x="389" y="48">Implied by company guidance</text>
+<line x1="48" x2="840" y1="322.0" y2="322.0" stroke="#dfe3e6"/><text x="40" y="326.0" text-anchor="end" fill="#55606a">0K</text>
+<line x1="48" x2="840" y1="236.0" y2="236.0" stroke="#dfe3e6"/><text x="40" y="240.0" text-anchor="end" fill="#55606a">40K</text>
+<line x1="48" x2="840" y1="150.0" y2="150.0" stroke="#dfe3e6"/><text x="40" y="154.0" text-anchor="end" fill="#55606a">80K</text>
+<line x1="48" x2="840" y1="64.0" y2="64.0" stroke="#dfe3e6"/><text x="40" y="68.0" text-anchor="end" fill="#55606a">120K</text>
+<path d="M80.0 322V312.2q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="92.0" y="301.2" text-anchor="middle">6.4</text><text x="92.0" y="342" text-anchor="middle" fill="#55606a">Q4 2024</text>
+<path d="M168.0 322V306.6q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="180.0" y="295.6" text-anchor="middle">9</text><text x="180.0" y="342" text-anchor="middle" fill="#55606a">Q1 2025</text>
+<path d="M256.0 322V291.6q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="268.0" y="280.6" text-anchor="middle">16</text><text x="268.0" y="342" text-anchor="middle" fill="#55606a">Q2 2025</text>
+<path d="M344.0 322V274.4q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="356.0" y="263.4" text-anchor="middle">24</text><text x="356.0" y="342" text-anchor="middle" fill="#55606a">Q3 2025</text>
+<path d="M432.0 322V244.3q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="444.0" y="233.3" text-anchor="middle">38</text><text x="444.0" y="342" text-anchor="middle" fill="#55606a">Q4 2025</text>
+<path d="M520.0 322V231.4q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="532.0" y="220.4" text-anchor="middle">44</text><text x="532.0" y="342" text-anchor="middle" fill="#55606a">Q1 2026</text>
+<path d="M608.0 322V184.1q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="620.0" y="173.1" text-anchor="middle">66</text><text x="620.0" y="342" text-anchor="middle" fill="#55606a">Q2 2026</text>
+<path d="M696.0 322V147.6q0-4 4-4h16q4 0 4 4V322z" fill="#5b6975"/><text x="708.0" y="136.6" text-anchor="middle">83</text><text x="708.0" y="342" text-anchor="middle" fill="#55606a">Q3 2026</text>
+<path d="M776.0 322V111.0q0-4 4-4h16q4 0 4 4V322z" fill="#ffd84a"/>
+<path d="M788.0 130.7V81.2M782.0 130.7h12M782.0 81.2h12" stroke="#101418" stroke-width="2"/>
+<rect x="805.0" y="113.4" width="9" height="10.8" rx="2" fill="#257de0"/>
+<text x="770.0" y="85.2" text-anchor="end" font-weight="400">High 112</text>
+<text x="770.0" y="111.0" text-anchor="end" font-weight="700">Base 100</text>
+<text x="770.0" y="134.7" text-anchor="end" font-weight="400">Low 89</text>
+<text x="796.0" y="342" text-anchor="middle" font-weight="700">Q4 2026</text>
+</svg>

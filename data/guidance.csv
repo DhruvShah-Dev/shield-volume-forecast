@@ -1,0 +1,9 @@
+year,known_from,after_quarter,low_k,high_k,note
+2025,2025-02-20,2024Q4,45,50,"Quoted as the prior range in the 2025-04-30 release. The February release text does not state it, so the date is approximate."
+2025,2025-04-30,2025Q1,52,58,
+2025,2025-07-30,2025Q2,68,73,
+2025,2025-10-29,2025Q3,80,82,
+2026,2026-02-19,2025Q4,210,225,
+2026,2026-05-07,2026Q1,230,245,
+2026,2026-07-30,2026Q2,270,285,
+2026,2026-11-05,2026Q3,285,290,
